@@ -1,6 +1,6 @@
 Welcome to the pldfit wiki!
 
-# Protein-Ligand Biosensor Data Fitting in R
+### Protein-Ligand Biosensor Data Fitting in R
 -----
 There are two popular biosensor techniques:  
 * Bio-layer interferometry (BLI) 
