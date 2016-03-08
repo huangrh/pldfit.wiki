@@ -21,7 +21,7 @@ Model to be developed in the package:
 -----
 ### To learn more about the background of biosensor data fitting:  
 
-https://huangrenhuai.github.io/pldfit/vignettes/Protein-Ligand%20Biosensor%20Data%20Fitting.html
+https://huangrh.github.io/pldfit/vignettes/Protein-Ligand%20Biosensor%20Data%20Fitting.html
 
 -----
 ### To install the package in R:  
